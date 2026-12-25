@@ -53,9 +53,9 @@ Preserve spreadsheet-compatible columns A-Y, excluding U/V/W, and include Z
 | C, SortNyckel | Assign deterministically when exporting; not a recognition target or unique source identity. |
 | D, DBref | Preserve volume/year/notice number. Use `-` for unnumbered notices. Implied rows retain the referring notice's DBref. |
 | E/F, Döddatum/BG | Use an explicit death date; if absent, use burial date and mark F. |
-| G-I, names | Match spelling in the death notice, rather than modernize it. |
+| G-I, names | Retain source spelling; join patronymics and capitalize names for indexing. Derive children's patronymics from named fathers, marking them derived. Do not apply these transformations to recognition ground truth. |
 | J/K, occupation/address | Extract from the deceased person's evidence, not a relative's. Preserve source wording before optional normalization. |
-| L, Föddatum | Use an explicit birth date if present. If only age is available, calculate a birth year only, never invent month/day. |
+| L, Föddatum | Use an explicit birth date if present. For approximate calculations prefer age at death before other timespans; calculate only a year. If neither birth date nor age is given, leave blank. Never invent month/day. |
 | M, DP | Ignore; this is baptism date, not a calculated-date flag. |
 | N-Q, age | Retain stated years/months/weeks/days and their units separately. |
 | R/S, civil status/date | Extract with the correct person and event attribution. |
@@ -67,8 +67,10 @@ Preserve spreadsheet-compatible columns A-Y, excluding U/V/W, and include Z
 Dates must retain partial precision using zero-filled components, such as
 `YYYY0000` or `YYYYMM00`. Keep dates as strings, not spreadsheet numbers.
 Keep internal provenance for calculated birth years and burial-date substitution.
-The exact age-to-year convention, rounding at uncertain dates, and incomplete
-age cases must be confirmed against existing records before implementation.
+Rounding at uncertain dates and incomplete age cases still need explicit
+handling before implementation. The pilot's 17270000 widowhood date is
+confirmed as an approximate derived year from autumn 1690 plus 37 years
+together; it is a civil-status calculation, not a birth-year calculation.
 
 One notice can yield a primary row and additional implied rows. Generate the
 additional rows only for relatives explicitly stated to have died before 1751.
@@ -137,6 +139,57 @@ not started, and dataset expansion/held-out evaluation remain outstanding.
 The spreadsheet provides strong supervision for extraction and a guide to
 locating important handwriting. It supplies recognition targets only after
 the corresponding source text has been checked.
+
+### Pilot provenance preparation
+
+`phase2.py` exports the 294 trusted-range records and constructs 161 field
+assessments for the seven confirmed pilot notices. The current review is
+`provenance/pilot-reviewed/field-review.csv`, with full evidence in the JSON
+version. It has 66 explicit and 15 derived source-target proposals, one
+other-source assessment, 37 unknown assessments and 42 administrative/ignored
+fields. These original proposal files retain their disabled masks.
+
+Confirmed decisions are kept in `provenance/review-decisions.json`:
+children's patronymics may be derived; source-spelled names are joined and
+capitalized; H:/hust: may be expanded to hustru for indexing. Source targets
+retain Janson rather than silently replacing it with the index's Jansson.
+The mothers in notices 004/005 come from birth notices and are kept as
+separate enrichment. Exact three months in notice 006 is not supported by
+the wording "några månader", so it is not a source-only target.
+
+The user confirmed inserted Peter (line 34), corrected banden to bonden
+(line 48), and explained Olof Lars dotter as Olof Larssons dotter. These
+later decisions inform Phase 2 evidence without altering the committed
+Phase 1 baseline, reviewed HTML or CER calculation.
+
+### Imported pilot approvals
+
+The user-reviewed CSV has been imported separately using `import_phase2.py`;
+it has not been overwritten. `approved-fields.json` and `approval-status.json`
+record 103 approvals, two rejections, 14 pending proposals and 42 ignored
+fields. Of the approvals, 73 explicit/derived values and 17 confirmed missing
+age components are usable for structured extraction/evaluation. Thirteen
+unsupported or external-only approvals remain masked. These are not Kraken
+recognition labels.
+
+Additional confirmed decisions are in `provenance/import-decisions.json`:
+
+- Missing age components are presumed zero for arithmetic, but retain an
+  empty literal target, `not-stated` provenance and a separate zero default.
+  Absence requires a complete, confirmed notice; an uncertain stated amount
+  such as notice 006's "några månader" is not an absent component.
+- Birth parishes of notices 004/005 use external birth-notice or geographical
+  knowledge and are not usable notice-only targets.
+- BG and birthname are naturally sparse. Their 14 pending rows remain masked;
+  other unsupported blanks are not automatically negative labels. Evaluate
+  populated fields and reviewed absences separately.
+- Notice 007's rejected commentary remains rejected. The confirmed surname
+  Ternstedt (source genitive Ternstedtz) is retained as an unapproved corrected
+  target, without changing literal recognition text.
+
+The pilot's completed review decisions are now preserved and validated.
+Pending sparse-field proposals, corpus-wide provenance review, recognition
+ground-truth preparation and training remain outstanding.
 
 ## Phase 3: create sparse, exact recognition ground truth
 

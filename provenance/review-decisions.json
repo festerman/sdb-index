@@ -1,0 +1,29 @@
+{
+  "source": "user Phase 2 clarification",
+  "policies": {
+    "children_patronymics": "Derive from named fathers and classify as derived, not explicitly written child surnames.",
+    "names": "Retain source spelling, join patronymics and capitalize names.",
+    "title_abbreviations": "Expand H: and hust: to hustru for structured indexing; preserve literal text for recognition.",
+    "birth_year_calculation": "Prefer age at death before other timespans. If neither birth date nor age is given, leave birth date blank. Do not invent month/day.",
+    "notice_010_widowhood_year": "Retain 17270000 as an approximate derived year from autumn 1690 plus 37 years together.",
+    "source_scope": "Only current-notice-supported facts are indexing targets; birth-notice confirmation and other-source enrichment are later steps.",
+    "other_source_mothers": "Kierstin Larsdotter in 004 and Margta Andersdotter in 005 are from birth notices.",
+    "notice_006_family_phrase": "Olof Lars dotter means Olof Larssons dotter."
+  },
+  "line_corrections": [
+    {
+      "line_order": 34,
+      "line_id": "_9e80f035-b3ef-4a21-8671-0cca75f27cab",
+      "previous_verified_text": null,
+      "verified_text": "Peter",
+      "note": "User confirms the inserted given name Peter, son of Per Erson; Phase 1 baseline and reviewed HTML are preserved."
+    },
+    {
+      "line_order": 48,
+      "line_id": "_ad030c4d-af39-48be-bc59-9c1be5f61979",
+      "previous_verified_text": "6o d. 19. Mart dödde banden Erik Janson i Telje, som war född",
+      "verified_text": "6o d. 19. Mart dödde bonden Erik Janson i Telje, som war född",
+      "note": "User corrects the previously reviewed banden to bonden. All other text is retained from the Phase 1 human reading."
+    }
+  ]
+}

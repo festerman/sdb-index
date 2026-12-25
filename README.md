@@ -97,6 +97,76 @@ baseline output, not training ground truth. Notice-to-index links remain
 unverified until reviewed; baseline generation alone does not finish Phase 1.
 See [the training plan](TRAINING_PLAN.md) for the remaining phases.
 
+## Phase 2 field provenance
+
+The current pilot review is
+`provenance/pilot-reviewed/field-review.csv`; the JSON version also includes
+source-line IDs, polygons, person/event attribution and separate enrichment
+facts. `raw-index.json` preserves the main sheet's A-Z text and cell attributes
+for 1751-1768, including repeated DBrefs and unnumbered notices. Its unique
+record IDs use source row numbers, not DBref alone. The 1769 placeholders and
+helper sheets are excluded.
+
+`provenance/review-decisions.json` records the confirmed name-formatting,
+derived-patronymic, title-expansion and approximate-year policies, plus the
+later corrections to lines 34 and 48. These do not change the Phase 1 baseline.
+`provenance/pilot-seed.json` contains the field-evidence proposals.
+
+To regenerate a review in a **new** directory:
+
+```sh
+source .venv/bin/activate
+python phase2.py --output provenance/new-review
+```
+
+Existing output directories are never overwritten. Review `source_target`
+alongside `raw_index_value`, `evidence_lines`, `provenance` and `notes`.
+Provenance classifies the proposed source-only target, not every fact in the
+original index cell. For example, a notice-supported summary can omit a
+mother's name known only from a birth notice. The original value and separate
+enrichment facts remain available.
+
+The proposal exports keep all training/evaluation masks off.
+Unknown fields, other-notice facts and administrative columns are not
+automatically treated as gold labels. These structured targets are not
+verbatim line-transcription labels for Kraken.
+
+### Imported pilot review
+
+The reviewed CSV is preserved unchanged. `approved-fields.json` and
+`approval-status.json` in `provenance/pilot-reviewed/` contain the separate
+import: 103 approved fields, two rejected, 14 still proposed and 42 ignored.
+There are 90 usable structured targets: 73 explicit/derived values and 17
+reviewed missing age components. Thirteen approved but unsupported/external
+fields remain masked.
+
+Missing age years/months/weeks/days retain a blank source target with
+`provenance: not-stated` and a separate `age_arithmetic_default: "0"`.
+This means presumed zero for age arithmetic, not a literal written zero.
+The rejected "några månader" in notice 006 is a stated, uncertain amount;
+it receives no zero default.
+
+The birth parishes of notices 004/005 remain unusable: one comes from a birth
+notice, the other from village-to-parish knowledge. Other unresolved blank
+fields are not automatically absence labels. BG and birthname are naturally
+sparse; their 14 still-proposed rows remain excluded. Report populated fields
+and confirmed absences separately so frequent blanks do not inflate accuracy.
+The rejected commentary for notice 007 retains the user's Ternstedt/genitive
+correction as an unapproved replacement, not a silently approved target.
+
+For a **newly reviewed** export, import its CSV with:
+
+```sh
+python import_phase2.py provenance/new-review
+```
+
+The importer accepts `accepted` or `approved`, validates identifiers, raw
+values, source fingerprints and notice-local evidence, and computes masks
+itself. It refuses existing approval outputs. Additional confirmed policies
+are recorded in `provenance/import-decisions.json`; original proposals,
+baseline readings, spreadsheet and model are not changed. Recognition
+training has not started.
+
 ## IIIF downloader environment
 
 The official Riksarkivet IIIF downloader is installed in `iiif_download/`.

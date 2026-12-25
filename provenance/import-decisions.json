@@ -1,0 +1,33 @@
+{
+  "source": "user confirmation after CSV review",
+  "accepted_status_means": "approved",
+  "missing_age_components": {
+    "columns": ["N", "O", "P", "Q"],
+    "accepted_empty_unknown_target": "not-stated",
+    "literal_source_target": "",
+    "arithmetic_default": "0",
+    "note": "The user presumes missing age components to be zero. Preserve a blank source target and a separate arithmetic default, rather than claiming a written zero. Stated but uncertain components are not missing."
+  },
+  "birth_parishes": {
+    "EI:1/1751/004": {
+      "raw_index_provenance": "other-source",
+      "source": "external birth notice",
+      "usable": false
+    },
+    "EI:1/1751/005": {
+      "raw_index_provenance": "derived-external-knowledge",
+      "source": "knowledge that Sör Hovberga is in Tärna",
+      "usable": false
+    }
+  },
+  "rejected_field_suggestions": {
+    "EI:1/1751/007:X": {
+      "source_target": "Maka till Fiscalen Ternstedt.",
+      "note": "User explains that Ternstedt is the name and the source's trailing z is a genitive marker. This is a new suggestion only; the reviewed field remains rejected and masked."
+    }
+  },
+  "sparse_fields": {
+    "columns": ["F", "I"],
+    "note": "BG and birthname are naturally sparse. Proposed rows remain unapproved; their blank values are not automatically zero, negative labels or missing review."
+  }
+}

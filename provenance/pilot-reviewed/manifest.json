@@ -1,0 +1,57 @@
+{
+  "status": "awaiting-field-review",
+  "sources": [
+    {
+      "path": "/home/staffan/workspace/sdb-index/indexed/U-Tärna 1751-1799_enhanced.ods",
+      "bytes": 473577,
+      "sha256": "80eb01c808cedf48f549b6a77c1c6efb46a1837ca10c99e1de97563dd662cb08"
+    },
+    {
+      "path": "/home/staffan/workspace/sdb-index/baseline/C0020717_00011/reviewed-lines.json",
+      "bytes": 33402,
+      "sha256": "89d9f4bdf5740dbdc03b4c1c48874087c4fe4f724eaef410d2e2b2508611e6b6"
+    },
+    {
+      "path": "/home/staffan/workspace/sdb-index/baseline/C0020717_00011/notice-review.csv",
+      "bytes": 953,
+      "sha256": "9aaef2d7587a672f585be07c5e2c6fa8a7a36eb9c4d8350b26134dba7ff9ce3c"
+    },
+    {
+      "path": "/home/staffan/workspace/sdb-index/baseline/C0020717_00011/lines.json",
+      "bytes": 80820,
+      "sha256": "8d225d27f7fdcfae82a04614cfc3bf32bf3d4186c1e3da52feb244f14ed31160"
+    },
+    {
+      "path": "/home/staffan/workspace/sdb-index/provenance/pilot-seed.json",
+      "bytes": 15681,
+      "sha256": "e7eda9ae0785f60154bcad783c90235a2b406dbb3d30cb0b45401b93e446e234"
+    },
+    {
+      "path": "/home/staffan/workspace/sdb-index/provenance/review-decisions.json",
+      "bytes": 1761,
+      "sha256": "b264bebf89f4470746bb9990c044e841c382b6115c170db7ecd607b131ba30d4"
+    }
+  ],
+  "trusted_index_rows": 294,
+  "pilot_notice_count": 7,
+  "pilot_field_count": 161,
+  "provenance_counts": {
+    "explicit": 66,
+    "derived": 15,
+    "other-source": 1,
+    "unknown": 37,
+    "administrative": 42
+  },
+  "all_training_and_evaluation_masks": false,
+  "source_targets_are": "proposals for structured indexing, not line-recognition transcripts",
+  "confirmed_policies": {
+    "children_patronymics": "Derive from named fathers and classify as derived, not explicitly written child surnames.",
+    "names": "Retain source spelling, join patronymics and capitalize names.",
+    "title_abbreviations": "Expand H: and hust: to hustru for structured indexing; preserve literal text for recognition.",
+    "birth_year_calculation": "Prefer age at death before other timespans. If neither birth date nor age is given, leave birth date blank. Do not invent month/day.",
+    "notice_010_widowhood_year": "Retain 17270000 as an approximate derived year from autumn 1690 plus 37 years together.",
+    "source_scope": "Only current-notice-supported facts are indexing targets; birth-notice confirmation and other-source enrichment are later steps.",
+    "other_source_mothers": "Kierstin Larsdotter in 004 and Margta Andersdotter in 005 are from birth notices.",
+    "notice_006_family_phrase": "Olof Lars dotter means Olof Larssons dotter."
+  }
+}

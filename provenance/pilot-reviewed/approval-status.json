@@ -1,0 +1,162 @@
+{
+  "review_status_counts": {
+    "not-a-target": 42,
+    "approved": 103,
+    "proposed": 14,
+    "rejected": 2
+  },
+  "usable_field_count": 90,
+  "usable_not_stated_age_count": 17,
+  "approved_but_masked": [
+    {
+      "dbref": "EI:1/1751/004",
+      "column": "J",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/004",
+      "column": "S",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/004",
+      "column": "T",
+      "provenance": "unknown",
+      "value_status": "external-only"
+    },
+    {
+      "dbref": "EI:1/1751/004",
+      "column": "X",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/005",
+      "column": "J",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/005",
+      "column": "S",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/005",
+      "column": "T",
+      "provenance": "unknown",
+      "value_status": "external-only"
+    },
+    {
+      "dbref": "EI:1/1751/005",
+      "column": "X",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/006",
+      "column": "X",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/007",
+      "column": "K",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/007",
+      "column": "S",
+      "provenance": "other-source",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/009",
+      "column": "S",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    },
+    {
+      "dbref": "EI:1/1751/009",
+      "column": "X",
+      "provenance": "unknown",
+      "value_status": "unknown"
+    }
+  ],
+  "pending": [
+    {
+      "dbref": "EI:1/1751/004",
+      "column": "F"
+    },
+    {
+      "dbref": "EI:1/1751/004",
+      "column": "I"
+    },
+    {
+      "dbref": "EI:1/1751/005",
+      "column": "F"
+    },
+    {
+      "dbref": "EI:1/1751/005",
+      "column": "I"
+    },
+    {
+      "dbref": "EI:1/1751/006",
+      "column": "F"
+    },
+    {
+      "dbref": "EI:1/1751/006",
+      "column": "I"
+    },
+    {
+      "dbref": "EI:1/1751/007",
+      "column": "F"
+    },
+    {
+      "dbref": "EI:1/1751/007",
+      "column": "I"
+    },
+    {
+      "dbref": "EI:1/1751/008",
+      "column": "F"
+    },
+    {
+      "dbref": "EI:1/1751/008",
+      "column": "I"
+    },
+    {
+      "dbref": "EI:1/1751/009",
+      "column": "F"
+    },
+    {
+      "dbref": "EI:1/1751/009",
+      "column": "I"
+    },
+    {
+      "dbref": "EI:1/1751/010",
+      "column": "F"
+    },
+    {
+      "dbref": "EI:1/1751/010",
+      "column": "I"
+    }
+  ],
+  "rejected": [
+    {
+      "dbref": "EI:1/1751/006",
+      "column": "O",
+      "notes": "The notice says några månader, not exactly three. Do not train against index value 3 without further evidence."
+    },
+    {
+      "dbref": "EI:1/1751/007",
+      "column": "X",
+      "notes": "Source-supported subset of index commentary. External marriage-date provenance is not a source-image target; source spouse spelling differs from index Fernstedt – but index is wrong: the name is “Ternstedt”, and the trailing ‘z’ is a genitive marker. "
+    }
+  ],
+  "evaluation_note": "Report populated fields and reviewed absences separately; never score unknowns or let sparse blanks dominate accuracy.",
+  "recognition_training_started": false
+}
