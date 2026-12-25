@@ -1,0 +1,743 @@
+{
+  "image_id": "C0020717_00011",
+  "source_review": {
+    "path": "/home/staffan/workspace/sdb-index/baseline/C0020717_00011/review.html",
+    "bytes": 94758,
+    "sha256": "641f4e01d618a302e5e8e2a76575c00318b01ac01b69122acab7985432e91651"
+  },
+  "original_baseline_modified": false,
+  "lines": [
+    {
+      "order": 1,
+      "line_id": "_e5958a15-5769-4608-b6a0-98baabe8efbe",
+      "baseline_text": "8. d. 9. maji dödde anders andersons Swarmoder,",
+      "displayed_machine_text": "8. d. 9. maji dödde anders andersons Swarmoder,",
+      "human_review_raw": "\"8. d. 9. maji dödde anders andersons Swärmoder,\"",
+      "verified_text": "8. d. 9. maji dödde anders andersons Swärmoder,",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 2,
+      "line_id": "_b9ee58d0-2179-4486-8081-9046a7ea7bd9",
+      "baseline_text": "hust: Margta Jans dotter, i swnsbo, som är 1669. d. 7.",
+      "displayed_machine_text": "hust: Margta Jans dotter, i swnsbo, som är 1669. d. 7.",
+      "human_review_raw": "\"hust: Margta Jans dotter, i Smesbo, som år 1669. d. 7.\"",
+      "verified_text": "hust: Margta Jans dotter, i Smesbo, som år 1669. d. 7.",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 3,
+      "line_id": "_f3606dc0-c0d9-47c5-b723-22a67e764dbc",
+      "baseline_text": "maii war födder af ärliga föräldrar i holmbo",
+      "displayed_machine_text": "maii war födder af ärliga föräldrar i holmbo",
+      "human_review_raw": "OK",
+      "verified_text": "maii war födder af ärliga föräldrar i holmbo",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 4,
+      "line_id": "_fba9bb34-4cd3-4d3a-afc0-5b62f67f7d26",
+      "baseline_text": "och kumla Sochn. blef gift 1699 om håten hit",
+      "displayed_machine_text": "och kumla Sochn. blef gift 1699 om håten hit",
+      "human_review_raw": "\"och Kumla Sochn. Blef gift 1699 om hösten hit\"",
+      "verified_text": "och Kumla Sochn. Blef gift 1699 om hösten hit",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 5,
+      "line_id": "_dc53e547-78db-4f7f-975f-0f7a77352f44",
+      "baseline_text": "til siesbo. har i lifstiden stått sit hus wäl",
+      "displayed_machine_text": "til siesbo. har i lifstiden stått sit hus wäl",
+      "human_review_raw": "\"til smesbo. har i lifstiden stått sit hus wäl\"",
+      "verified_text": "til smesbo. har i lifstiden stått sit hus wäl",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 6,
+      "line_id": "_9e82a899-f610-43a7-830a-369cf7f9ae4f",
+      "baseline_text": "före. blef änka 1738. d 11. Junii och lefde ledan",
+      "displayed_machine_text": "före. blef änka 1738. d 11. Junii och lefde ledan",
+      "human_review_raw": "\"före. blef änka 1738. d 11. Junii och lefde sedan\"",
+      "verified_text": "före. blef änka 1738. d 11. Junii och lefde sedan",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 7,
+      "line_id": "_de99340e-2cc2-4554-940d-8d989972506e",
+      "baseline_text": "til slutet i samma ankostånd, blef sängliggan¬",
+      "displayed_machine_text": "til slutet i samma ankostånd, blef sängliggan¬",
+      "human_review_raw": "til slutet i samma änkostånd, blef sängliggan¬",
+      "verified_text": "til slutet i samma änkostånd, blef sängliggan¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 8,
+      "line_id": "_f0a73d54-a390-4c15-a587-789f5f972c86",
+      "baseline_text": "sist 1. ½ år, då siukdomen bestod uti ledwärk,",
+      "displayed_machine_text": "sist 1. ½ år, då siukdomen bestod uti ledwärk,",
+      "human_review_raw": "OK",
+      "verified_text": "sist 1. ½ år, då siukdomen bestod uti ledwärk,",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 9,
+      "line_id": "_4356d4eb-f636-4232-afa5-72386165f202",
+      "baseline_text": "begrafs d 20. Maii. lefwat 82. år.",
+      "displayed_machine_text": "begrafs d 20. Maii. lefwat 82. år.",
+      "human_review_raw": "\"begrofs d 20. Maii. lefwat 82. år.\"",
+      "verified_text": "begrofs d 20. Maii. lefwat 82. år.",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 10,
+      "line_id": "_fc25e278-1d19-4520-be81-e9635333d6ac",
+      "baseline_text": "d. 18. Maji dödde ankan hustru anna ols det¬",
+      "displayed_machine_text": "d. 18. Maji dödde ankan hustru anna ols det¬",
+      "human_review_raw": "\"d. 18. Maji dödde änkan hustru anna ols dot¬\"",
+      "verified_text": "d. 18. Maji dödde änkan hustru anna ols dot¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 11,
+      "line_id": "_5d038dc3-bd34-4970-a968-7fa9a7444e93",
+      "baseline_text": "ter i moßsan, som war född 1694 af Chri¬",
+      "displayed_machine_text": "ter i moßan, som war född 1694 af Chri¬",
+      "human_review_raw": "OK",
+      "verified_text": "ter i moßan, som war född 1694 af Chri¬",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 12,
+      "line_id": "_44fae78f-8f9e-4815-8ef4-2a1586a0d8d7",
+      "baseline_text": "steliga föräldnar uti hwittinge församl:",
+      "displayed_machine_text": "steliga föräldnar uti hwittinge församl:",
+      "human_review_raw": "OK",
+      "verified_text": "steliga föräldnar uti hwittinge församl:",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 13,
+      "line_id": "_99015ab4-475e-49ab-8919-61bc84fe520f",
+      "baseline_text": "och nilkbo. Tiente hos wackert folk i tolf",
+      "displayed_machine_text": "och nilkbo. Tiente hos wackert folk i tolf",
+      "human_review_raw": "\"och nickbo. Tiente hos wackert folk i tolf\"",
+      "verified_text": "och nickbo. Tiente hos wackert folk i tolf",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 14,
+      "line_id": "_3828dbc3-79a6-4f32-ae40-9260ee2942f8",
+      "baseline_text": "är. Sedan blef hon gift hit til Sochnen",
+      "displayed_machine_text": "är. Sedan blef hon gift hit til Sochnen",
+      "human_review_raw": "\"år. Sedan blef hon gift hit til Sochnen\"",
+      "verified_text": "år. Sedan blef hon gift hit til Sochnen",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 15,
+      "line_id": "_e7ecefa6-71d3-4836-b070-dddd009b6b5b",
+      "baseline_text": "med ärlige Bonden anders Erson i meson",
+      "displayed_machine_text": "med ärlige Bonden anders Erson i meson",
+      "human_review_raw": "\"med ärlige Bonden anders Erson i moßan\"",
+      "verified_text": "med ärlige Bonden anders Erson i moßan",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 16,
+      "line_id": "_395ecfdd-25e6-4bec-87db-b934bd2e1c4a",
+      "baseline_text": "med hwilken hon samanlefde 29 år. Gedwäl¬",
+      "displayed_machine_text": "med hwilken hon samanlefde 29 år. Gedwäl¬",
+      "human_review_raw": "\"med hwilken hon samanlefde 29 år. Gud wäl¬\"",
+      "verified_text": "med hwilken hon samanlefde 29 år. Gud wäl¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 17,
+      "line_id": "_8723e0d7-94a1-4bf8-86fd-b165ab6619f3",
+      "baseline_text": "signadade dem under samma tid med 5. barn,",
+      "displayed_machine_text": "signadade dem under samma tid med 5. barn,",
+      "human_review_raw": "\"signadade dem under samma tid med 5. barn,\"",
+      "verified_text": "signadade dem under samma tid med 5. barn,",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 18,
+      "line_id": "_1768c978-9aef-449b-b955-e7f524881a19",
+      "baseline_text": "I lifstiden war hon mycket sacktmodig;",
+      "displayed_machine_text": "I lifstiden war hon mycket sacktmodig;",
+      "human_review_raw": "OK",
+      "verified_text": "I lifstiden war hon mycket sacktmodig;",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 19,
+      "line_id": "_6d78ff55-2c08-4f09-8b9b-8989c3c9a3aa",
+      "baseline_text": "men wid slutet blef hon liggande til sänga",
+      "displayed_machine_text": "men wid slutet blef hon liggande til sänga",
+      "human_review_raw": "\"men wid slutet blef hon liggande til sängz\"",
+      "verified_text": "men wid slutet blef hon liggande til sängz",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 20,
+      "line_id": "_cd57f5b4-aa42-4ed5-bf95-35a445bc3361",
+      "baseline_text": "",
+      "displayed_machine_text": "",
+      "human_review_raw": "Verified text: war The word war is added above bestod in line 22. Retain the word and its attachment; do not infer replacement versus insertion in a corrected running transcription.",
+      "verified_text": "war",
+      "review_status": "interlinear-word",
+      "annotation": {
+        "line_order": 20,
+        "line_id": "_cd57f5b4-aa42-4ed5-bf95-35a445bc3361",
+        "notice_dbref": "EI:1/1751/009",
+        "classification": "interlinear-word",
+        "related_line_order": 22,
+        "related_line_id": "_9f28a6ec-d9ca-4718-a3e4-c07f7fe04496",
+        "verified_text": "war",
+        "anchor_text": "bestod",
+        "placement": "above-anchor",
+        "exclude_as_independent_line": true,
+        "note": "The word war is added above bestod in line 22. Retain the word and its attachment; do not infer replacement versus insertion in a corrected running transcription."
+      }
+    },
+    {
+      "order": 21,
+      "line_id": "_6dd6d9df-b806-4b02-8b19-7e838adc0be3",
+      "baseline_text": "",
+      "displayed_machine_text": "",
+      "human_review_raw": "This region detects the ring/vocal mark above the u in uti on line 22, not an independent text line. Preserve the original image and parent-line evidence.",
+      "verified_text": null,
+      "review_status": "spurious-line-diacritic",
+      "annotation": {
+        "line_order": 21,
+        "line_id": "_6dd6d9df-b806-4b02-8b19-7e838adc0be3",
+        "notice_dbref": "EI:1/1751/009",
+        "classification": "spurious-line-diacritic",
+        "related_line_order": 22,
+        "related_line_id": "_9f28a6ec-d9ca-4718-a3e4-c07f7fe04496",
+        "anchor_text": "uti",
+        "exclude_as_independent_line": true,
+        "note": "This region detects the ring/vocal mark above the u in uti on line 22, not an independent text line. Preserve the original image and parent-line evidence."
+      }
+    },
+    {
+      "order": 22,
+      "line_id": "_9f28a6ec-d9ca-4718-a3e4-c07f7fe04496",
+      "baseline_text": "Siukdomen bestod uti passion, som wäl",
+      "displayed_machine_text": "Siukdomen bestod uti passion, som wäl",
+      "human_review_raw": "OK",
+      "verified_text": "Siukdomen bestod uti passion, som wäl",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 23,
+      "line_id": "_563ffefb-8267-4a92-a30b-cf803cb07248",
+      "baseline_text": "altidwar modren, then ock war til åndan påstående,",
+      "displayed_machine_text": "altidwar modren, then ock war til åndan påstående,",
+      "human_review_raw": "\"altid war modren, then ock war til ändan påstående,\"",
+      "verified_text": "altid war modren, then ock war til ändan påstående,",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 24,
+      "line_id": "_20dca65f-9c60-4391-9013-6d302c6c63c2",
+      "baseline_text": "men sedan knnde man märka at twinset infant sig¬",
+      "displayed_machine_text": "men sedan knnde man märka at twinset infant sig¬",
+      "human_review_raw": "\"men sedan knnde man märka at twinsot infant sig¬\"",
+      "verified_text": "men sedan knnde man märka at twinsot infant sig¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 25,
+      "line_id": "_e74f2301-0c2d-4660-94b7-9d65c61838b2",
+      "baseline_text": "57. år.",
+      "displayed_machine_text": "57. år.",
+      "human_review_raw": "OK",
+      "verified_text": "57. år.",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 26,
+      "line_id": "_38d1ec81-b734-48f4-bbd4-7ad70639a625",
+      "baseline_text": "10. d. 19. Junii dodde gamla ankan uti giöransbo. H: anna",
+      "displayed_machine_text": "10. d. 19. Junii dodde gamla ankan uti giöransbo. H: anna",
+      "human_review_raw": "\"10. d. 19. Junii dödde gamla änkan uti giöransbo. H: anna\"",
+      "verified_text": "10. d. 19. Junii dödde gamla änkan uti giöransbo. H: anna",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 27,
+      "line_id": "_be6f784e-f6ce-4f13-ad91-f20d4453f794",
+      "baseline_text": "Jans detter, som war födder af årliga föräldnar",
+      "displayed_machine_text": "Jans detter, som war födder af årliga föräldnar",
+      "human_review_raw": "\"Jans dotter, som war födder af ärliga föräldrar\"",
+      "verified_text": "Jans dotter, som war födder af ärliga föräldrar",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 28,
+      "line_id": "_5335beb3-128d-491d-ab3a-0cb5e83e6352",
+      "baseline_text": "uti Isatra nerrby Sochn. 1658. d. 26. Januarii, blef",
+      "displayed_machine_text": "uti Isatra nerrby Sochn. 1658. d. 26. Januarii, blef",
+      "human_review_raw": "\"uti Isättra norrby Sochn. 1658. d. 26. Januarii, blef\"",
+      "verified_text": "uti Isättra norrby Sochn. 1658. d. 26. Januarii, blef",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 29,
+      "line_id": "_67f04fd2-97d2-4ca4-9385-20d9f2aba32d",
+      "baseline_text": "gift hit til giöransbo 1690. om hösten och lefde med all",
+      "displayed_machine_text": "gift hit til giöransbo 1690. om hösten och lefde med all",
+      "human_review_raw": "OK",
+      "verified_text": "gift hit til giöransbo 1690. om hösten och lefde med all",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 30,
+      "line_id": "_7b2afaa6-7bef-46ed-88a6-4f942765369c",
+      "baseline_text": "alfwarsamhet och beskiedelighet med in man uti 37. år¬",
+      "displayed_machine_text": "alfwarsamhet och beskiedelighet med in man uti 37. år¬",
+      "human_review_raw": "\"alfwarsamhet och beskiedelighet med sin man uti 37. år¬\"",
+      "verified_text": "alfwarsamhet och beskiedelighet med sin man uti 37. år¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 31,
+      "line_id": "_72cb661a-e7c4-40fe-9e2b-270807e5124e",
+      "baseline_text": "lefde sedan änka ända til döden i stillhet och sagtmod¬",
+      "displayed_machine_text": "lefde sedan änka ända til döden i stillhet och sagtmod¬",
+      "human_review_raw": "OK",
+      "verified_text": "lefde sedan änka ända til döden i stillhet och sagtmod¬",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 32,
+      "line_id": "_7d931de7-9a09-4e34-be20-59b651a90611",
+      "baseline_text": "begrofs d. 24. Junii, sedan hon lefwat en god del",
+      "displayed_machine_text": "begrofs d. 24. Junii, sedan hon lefwat en god del",
+      "human_review_raw": "OK",
+      "verified_text": "begrofs d. 24. Junii, sedan hon lefwat en god del",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 33,
+      "line_id": "_11abe22f-43c7-4f2e-9d5a-69e913bf492a",
+      "baseline_text": "öfwer 93. år. Rödde af ålderdoms bräkligheten",
+      "displayed_machine_text": "öfwer 93. år. Rödde af ålderdoms bräkligheten",
+      "human_review_raw": "\"öfwer 93. år. Dödde af ålderdoms bräkligheten\"",
+      "verified_text": "öfwer 93. år. Dödde af ålderdoms bräkligheten",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 34,
+      "line_id": "_9e80f035-b3ef-4a21-8671-0cca75f27cab",
+      "baseline_text": "peter",
+      "displayed_machine_text": "peter",
+      "human_review_raw": "Inserted first name of the deceased in notice 4. Associate with the notice's opening line; exact integration into a corrected transcription is not yet specified.",
+      "verified_text": null,
+      "review_status": "inserted-name",
+      "annotation": {
+        "line_order": 34,
+        "line_id": "_9e80f035-b3ef-4a21-8671-0cca75f27cab",
+        "notice_dbref": "EI:1/1751/004",
+        "classification": "inserted-name",
+        "related_line_order": 35,
+        "related_line_id": "_e069e640-f42a-4cec-b4ab-9d4c720946c0",
+        "exclude_as_independent_line": true,
+        "note": "Inserted first name of the deceased in notice 4. Associate with the notice's opening line; exact integration into a corrected transcription is not yet specified."
+      }
+    },
+    {
+      "order": 35,
+      "line_id": "_e069e640-f42a-4cec-b4ab-9d4c720946c0",
+      "baseline_text": "4o C. 26. Januarii dödde Per Ersons tilla son i mgßsan",
+      "displayed_machine_text": "4o C. 26. Januarii dödde Per Ersons tilla son i mgßsan",
+      "human_review_raw": "\"4o d. 26. Januarii dödde Per Ersons lilla son i moßan\"",
+      "verified_text": "4o d. 26. Januarii dödde Per Ersons lilla son i moßan",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 36,
+      "line_id": "_179dea2c-6abd-40a5-9b6f-299781e609a0",
+      "baseline_text": "och begrafs d. 3. Febr derpå följande, som war fådd d. 13.",
+      "displayed_machine_text": "och begrafs d. 3. Febr derpå följande, som war fådd d. 13.",
+      "human_review_raw": "\"och begrafs d. 3. Febr derpå följande, som war född d. 13.\"",
+      "verified_text": "och begrafs d. 3. Febr derpå följande, som war född d. 13.",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 37,
+      "line_id": "_4b641b2f-05b0-4c44-a298-af96d9b07817",
+      "baseline_text": "Nov. 1744. har under korta lefnaden warit quick, fast",
+      "displayed_machine_text": "Nov. 1744. har under korta lefnaden warit quick, fast",
+      "human_review_raw": "OK",
+      "verified_text": "Nov. 1744. har under korta lefnaden warit quick, fast",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 38,
+      "line_id": "_5b854969-c3e2-4e19-a4be-07b4e3102860",
+      "baseline_text": "illand något krämpig nå wid slutet blef han ansat",
+      "displayed_machine_text": "illand något krämpig nå wid slutet blef han ansat",
+      "human_review_raw": "\"ibland något krämpig nu wid slutet blef han ansat\"",
+      "verified_text": "ibland något krämpig nu wid slutet blef han ansat",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 39,
+      "line_id": "_86233bad-f616-474a-9230-29c181fb5b07",
+      "baseline_text": "af hetsig feber der i han dödde öfwerskrefne do",
+      "displayed_machine_text": "af hetsig feber der i han dödde öfwerskrefne do",
+      "human_review_raw": "OK",
+      "verified_text": "af hetsig feber der i han dödde öfwerskrefne do",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 40,
+      "line_id": "_8e642ee2-7405-4d84-b3ea-3c2c6d0dd9f3",
+      "baseline_text": "sedan han lefwat 6 år och 11. weckor.",
+      "displayed_machine_text": "sedan han lefwat 6 år och 11. weckor.",
+      "human_review_raw": "OK",
+      "verified_text": "sedan han lefwat 6 år och 11. weckor.",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 41,
+      "line_id": "_245a3e2c-3b25-441f-8274-49410b52ccc9",
+      "baseline_text": "5o d. 16 Febr Södde Per Larssons Unga son wid namn",
+      "displayed_machine_text": "5o d. 16 Febr Södde Per Larssons Unga son wid namn",
+      "human_review_raw": "OK",
+      "verified_text": "5o d. 16 Febr Södde Per Larssons Unga son wid namn",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 42,
+      "line_id": "_4bb0b143-06de-4ef9-9c92-0c0b1339b846",
+      "baseline_text": "lars, som föddes den 11. Nov. 1749. i Sör hafberga, war¬",
+      "displayed_machine_text": "lars, som föddes den 11. Nov. 1749. i Sör hafberga, war¬",
+      "human_review_raw": "\"lars, som föddes den 11. Nov. 1749. i Sör hofberga, war¬\"",
+      "verified_text": "lars, som föddes den 11. Nov. 1749. i Sör hofberga, war¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 43,
+      "line_id": "_f28321b2-0aaa-4cd1-bb8e-ff039e0dcee3",
+      "baseline_text": "gwick och fosträdes wackert alt til slutet, då han",
+      "displayed_machine_text": "gwick och fosträdes wackert alt til slutet, då han",
+      "human_review_raw": "\"qwick och fostrades wackert alt til slutet, då han\"",
+      "verified_text": "qwick och fostrades wackert alt til slutet, då han",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 44,
+      "line_id": "_8e2aef5b-0146-46fb-9bee-ed1c496c5b40",
+      "baseline_text": "ansattes af en okand barn siukdom, hwar¬",
+      "displayed_machine_text": "ansattes af en okand barn siukdom, hwar¬",
+      "human_review_raw": "\"ansattes af en okänd barn siukdom, hwar¬\"",
+      "verified_text": "ansattes af en okänd barn siukdom, hwar¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 45,
+      "line_id": "_d770a5dd-2741-4423-9051-4d87adf4ad06",
+      "baseline_text": "uti han om sider dato ofwan skrefnan ¬",
+      "displayed_machine_text": "uti han om sider dato ofwan skrefnan ¬",
+      "human_review_raw": "OK",
+      "verified_text": "uti han om sider dato ofwan skrefnan ¬",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 46,
+      "line_id": "_cc9a974c-3f67-411b-82ca-92fab30d840c",
+      "baseline_text": "afled. sedan han lefnat 1. år och wid pas 3. måna¬",
+      "displayed_machine_text": "afled. sedan han lefnat 1. år och wid pas 3. måna¬",
+      "human_review_raw": "\"afled. sedan han lefwat 1. år och wid pas 3. måna¬\"",
+      "verified_text": "afled. sedan han lefwat 1. år och wid pas 3. måna¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 47,
+      "line_id": "_ce9267a2-61f1-4f57-a2f9-877c9de465c0",
+      "baseline_text": "den.",
+      "displayed_machine_text": "den.",
+      "human_review_raw": "\"der.\"",
+      "verified_text": "der.",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 48,
+      "line_id": "_ad030c4d-af39-48be-bc59-9c1be5f61979",
+      "baseline_text": "6o d. 19. Mart dödde banden Eris Jarson i Telje, som war född",
+      "displayed_machine_text": "6o d. 19. Mart dödde banden Eris Jarson i Telje, som war född",
+      "human_review_raw": "\"6o d. 19. Mart dödde banden Erik Janson i Telje, som war född\"",
+      "verified_text": "6o d. 19. Mart dödde banden Erik Janson i Telje, som war född",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 49,
+      "line_id": "_7194d750-0ef0-4d2b-90e4-a5886dceae14",
+      "baseline_text": "i Tila sochn och grälsta by 1716 d. 27. Sept: af Christel:",
+      "displayed_machine_text": "i Tila sochn och grälsta by 1716 d. 27. Sept: af Christel:",
+      "human_review_raw": "\"i Kila sochn och grälsta by 1716 d. 27. Sept: af Christel:\"",
+      "verified_text": "i Kila sochn och grälsta by 1716 d. 27. Sept: af Christel:",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 50,
+      "line_id": "_bc83ac2e-d8fa-473a-b816-d80587ad2128",
+      "baseline_text": "föräldnar, sedan han i ungdomen tient hos åt skilliga",
+      "displayed_machine_text": "föräldnar, sedan han i ungdomen tient hos åt skilliga",
+      "human_review_raw": "\"föräldrar, sedan han i ungdomen tient hos åt skilliga\"",
+      "verified_text": "föräldrar, sedan han i ungdomen tient hos åt skilliga",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 51,
+      "line_id": "_953d8047-bcc3-4ed2-b864-97eabee361a9",
+      "baseline_text": "i 13 års til begaf han sig 1o i äcktenskap med",
+      "displayed_machine_text": "i 13 års til begaf han sig 1o i äcktenskap med",
+      "human_review_raw": "\"i 13 års tid begaf han sig 1o i äcktenskap med\"",
+      "verified_text": "i 13 års tid begaf han sig 1o i äcktenskap med",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 52,
+      "line_id": "_c4f4765f-8b85-4575-92e5-449b24acb988",
+      "baseline_text": "änkan hustru Kierstin Pers dotter här i Tärna¬",
+      "displayed_machine_text": "änkan hustru Kierstin Pers dotter här i Tärna¬",
+      "human_review_raw": "OK",
+      "verified_text": "änkan hustru Kierstin Pers dotter här i Tärna¬",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 53,
+      "line_id": "_21b24d13-3e55-4f16-8706-5c4820411d70",
+      "baseline_text": "by 1743. d 23. octobr. och sedan efter hennes död. 2o",
+      "displayed_machine_text": "by 1743. d 23. octobr. och sedan efter hennes död. 2o",
+      "human_review_raw": "OK",
+      "verified_text": "by 1743. d 23. octobr. och sedan efter hennes död. 2o",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 54,
+      "line_id": "_84da6299-57cb-4306-8f70-5fb9d2e131f8",
+      "baseline_text": "med olof lars dotter i telje hijtru karin ols dotter",
+      "displayed_machine_text": "med olof lars dotter i telje hijtru karin ols dotter",
+      "human_review_raw": "\"med olof lars dotter i telje hustru karin ols dotter\"",
+      "verified_text": "med olof lars dotter i telje hustru karin ols dotter",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 55,
+      "line_id": "_c62a0744-093b-4e47-96ed-0bf482d2d7d5",
+      "baseline_text": "är 1750. D 7. octob. wid slutet af lefnaden blefe han",
+      "displayed_machine_text": "är 1750. D 7. octob. wid slutet af lefnaden blefe han",
+      "human_review_raw": "\"år 1750. D 7. octob. wid slutet af lefnaden blefe han\"",
+      "verified_text": "år 1750. D 7. octob. wid slutet af lefnaden blefe han",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 56,
+      "line_id": "_274e4c69-7290-42d2-a2cb-b0f56ca238c9",
+      "baseline_text": "ansatt af bröt wars samt håll och sting deri",
+      "displayed_machine_text": "ansatt af bröt wars samt håll och sting deri",
+      "human_review_raw": "\"ansatt af bröst wärk samt håll och sting deri\"",
+      "verified_text": "ansatt af bröst wärk samt håll och sting deri",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 57,
+      "line_id": "_db3d9dab-c0bf-4614-9cee-3414d16648e1",
+      "baseline_text": "han dödde ofuannamde dag, och blef begrafwen",
+      "displayed_machine_text": "han dödde ofuannamde dag, och blef begrafwen",
+      "human_review_raw": "\"han dödde ofwannamde dag, och blef begrafwen\"",
+      "verified_text": "han dödde ofwannamde dag, och blef begrafwen",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 58,
+      "line_id": "_73e7134c-d2dd-4265-b0eb-3648c89ed56c",
+      "baseline_text": "8r. april derefter sedan han lefwat 34 år och några måna¬",
+      "displayed_machine_text": "8r. april derefter sedan han lefwat 34 år och några måna¬",
+      "human_review_raw": "\"3. april derefter sedan han lefwat 34 år och några måna¬\"",
+      "verified_text": "3. april derefter sedan han lefwat 34 år och några måna¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 59,
+      "line_id": "_975b4f7d-f118-43fa-9dc6-5a3a4631fb55",
+      "baseline_text": "der.",
+      "displayed_machine_text": "der.",
+      "human_review_raw": "OK",
+      "verified_text": "der.",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 60,
+      "line_id": "_f3c04523-7e48-4a88-b8cf-40b9ed4f6c7e",
+      "baseline_text": "a. 3. maji dödde Fiscalen Ternstedt L: maker hust: Mar¬",
+      "displayed_machine_text": "a. 3. maji dödde Fiscalen Ternstedt L: maker hust: Mar¬",
+      "human_review_raw": "\"d. 3. maji dödde Fiscalen Ternstedtz K: maka hust: Mar¬\"",
+      "verified_text": "d. 3. maji dödde Fiscalen Ternstedtz K: maka hust: Mar¬",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 61,
+      "line_id": "_01351ae1-f14e-4de7-933b-d76e2a5ccf20",
+      "baseline_text": "gareta Bergia, som 1697. d 4 Julii war född i Vemo för¬",
+      "displayed_machine_text": "gareta Bergia, som 1697. d 4 Julii war född i Vemo för¬",
+      "human_review_raw": "OK",
+      "verified_text": "gareta Bergia, som 1697. d 4 Julii war född i Vemo för¬",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 62,
+      "line_id": "_19b7eddd-ad37-43c0-9997-fc6ea1dadcac",
+      "baseline_text": "saml. uti finland, des föräldrar woro Hr Probsten",
+      "displayed_machine_text": "saml. uti finland, des föräldrar woro Hr Probsten",
+      "human_review_raw": "OK",
+      "verified_text": "saml. uti finland, des föräldrar woro Hr Probsten",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 63,
+      "line_id": "_4aed5560-f282-42f6-95e7-91eee8b0229a",
+      "baseline_text": "Pet Bergius öfwer pemars församling och modra",
+      "displayed_machine_text": "Pet Bergius öfwer pemars församling och modra",
+      "human_review_raw": "\"Pet Bergius öfwer pemars församling och modren\"",
+      "verified_text": "Pet Bergius öfwer pemars församling och modren",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 64,
+      "line_id": "_d3634da7-3968-4d98-bc51-f513ff7c741e",
+      "baseline_text": "dordtbea faberman. Efter många bedröfwelset",
+      "displayed_machine_text": "dordtbea faberman. Efter många bedröfwelset",
+      "human_review_raw": "\"dorothea faberman. Efter många bedröfwelser\"",
+      "verified_text": "dorothea faberman. Efter många bedröfwelser",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 65,
+      "line_id": "_6634dfbc-34b7-4d78-ba33-95dc27474099",
+      "baseline_text": "och flyttningar här i wärden, blefw hon an",
+      "displayed_machine_text": "och flyttningar här i wärden, blefw hon an",
+      "human_review_raw": "\"och flyttningar här i wärden, blef hon an\"",
+      "verified_text": "och flyttningar här i wärden, blef hon an",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 66,
+      "line_id": "_d46d80d5-6085-4c9f-8e51-ff9b0b537526",
+      "baseline_text": "sätt af håll och stang wid slåtet, deri hon dödh",
+      "displayed_machine_text": "sätt af håll och stang wid slåtet, deri hon dödh",
+      "human_review_raw": "\"satt af håll och sting wid slutet, deri hon döde\"",
+      "verified_text": "satt af håll och sting wid slutet, deri hon döde",
+      "review_status": "corrected",
+      "annotation": null
+    },
+    {
+      "order": 67,
+      "line_id": "_5d574744-78f2-4106-93db-282443d846d8",
+      "baseline_text": "och blef begrafwen d 12. maij, sedan hon lefwat",
+      "displayed_machine_text": "och blef begrafwen d 12. maij, sedan hon lefwat",
+      "human_review_raw": "OK",
+      "verified_text": "och blef begrafwen d 12. maij, sedan hon lefwat",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 68,
+      "line_id": "_c352e439-d4c5-41e1-9bcf-956a8a586210",
+      "baseline_text": "53. år och 10. månader.",
+      "displayed_machine_text": "53. år och 10. månader.",
+      "human_review_raw": "OK",
+      "verified_text": "53. år och 10. månader.",
+      "review_status": "confirmed",
+      "annotation": null
+    },
+    {
+      "order": 69,
+      "line_id": "_f0a4e400-3821-4568-bb22-1cb0c48e601c",
+      "baseline_text": "70",
+      "displayed_machine_text": "70",
+      "human_review_raw": "Verified text: 7º The seventh notice's ordinal number belongs at the beginning of line 60, not after the notice body. Baseline recognition was 70.",
+      "verified_text": "7º",
+      "review_status": "detached-notice-number",
+      "annotation": {
+        "line_order": 69,
+        "line_id": "_f0a4e400-3821-4568-bb22-1cb0c48e601c",
+        "notice_dbref": "EI:1/1751/007",
+        "classification": "detached-notice-number",
+        "related_line_order": 60,
+        "related_line_id": "_f3c04523-7e48-4a88-b8cf-40b9ed4f6c7e",
+        "verified_text": "7º",
+        "placement": "beginning-of-related-line",
+        "exclude_as_independent_line": true,
+        "note": "The seventh notice's ordinal number belongs at the beginning of line 60, not after the notice body. Baseline recognition was 70."
+      }
+    }
+  ]
+}

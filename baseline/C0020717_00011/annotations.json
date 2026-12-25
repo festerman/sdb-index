@@ -1,0 +1,53 @@
+{
+  "image_id": "C0020717_00011",
+  "source": "user image review",
+  "baseline_modified": false,
+  "annotations": [
+    {
+      "line_order": 34,
+      "line_id": "_9e80f035-b3ef-4a21-8671-0cca75f27cab",
+      "notice_dbref": "EI:1/1751/004",
+      "classification": "inserted-name",
+      "related_line_order": 35,
+      "related_line_id": "_e069e640-f42a-4cec-b4ab-9d4c720946c0",
+      "exclude_as_independent_line": true,
+      "note": "Inserted first name of the deceased in notice 4. Associate with the notice's opening line; exact integration into a corrected transcription is not yet specified."
+    },
+    {
+      "line_order": 69,
+      "line_id": "_f0a4e400-3821-4568-bb22-1cb0c48e601c",
+      "notice_dbref": "EI:1/1751/007",
+      "classification": "detached-notice-number",
+      "related_line_order": 60,
+      "related_line_id": "_f3c04523-7e48-4a88-b8cf-40b9ed4f6c7e",
+      "verified_text": "7º",
+      "placement": "beginning-of-related-line",
+      "exclude_as_independent_line": true,
+      "note": "The seventh notice's ordinal number belongs at the beginning of line 60, not after the notice body. Baseline recognition was 70."
+    },
+    {
+      "line_order": 20,
+      "line_id": "_cd57f5b4-aa42-4ed5-bf95-35a445bc3361",
+      "notice_dbref": "EI:1/1751/009",
+      "classification": "interlinear-word",
+      "related_line_order": 22,
+      "related_line_id": "_9f28a6ec-d9ca-4718-a3e4-c07f7fe04496",
+      "verified_text": "war",
+      "anchor_text": "bestod",
+      "placement": "above-anchor",
+      "exclude_as_independent_line": true,
+      "note": "The word war is added above bestod in line 22. Retain the word and its attachment; do not infer replacement versus insertion in a corrected running transcription."
+    },
+    {
+      "line_order": 21,
+      "line_id": "_6dd6d9df-b806-4b02-8b19-7e838adc0be3",
+      "notice_dbref": "EI:1/1751/009",
+      "classification": "spurious-line-diacritic",
+      "related_line_order": 22,
+      "related_line_id": "_9f28a6ec-d9ca-4718-a3e4-c07f7fe04496",
+      "anchor_text": "uti",
+      "exclude_as_independent_line": true,
+      "note": "This region detects the ring/vocal mark above the u in uti on line 22, not an independent text line. Preserve the original image and parent-line evidence."
+    }
+  ]
+}

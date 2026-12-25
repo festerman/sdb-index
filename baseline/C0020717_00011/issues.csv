@@ -1,0 +1,9 @@
+category,line_orders,status,observation
+reading-order,1-33;35-68,user-confirmed,"Serialized XML puts right-hand notices 8-10 before left-hand notices 4-7. User confirms reading order is OK; retain serialized order and separate notice membership."
+segmentation,20;22,human-classified,"Line 20 is the interlinear word war above bestod on line 22; retain as attached text rather than an independent line."
+segmentation,21;22,human-classified,"Line 21 is a spurious text-line detection of the vocal mark over u in uti on line 22."
+notice-assignment,34;35,human-classified,"Line 34 is the inserted first name of the deceased in notice 4; attach to the opening-line context."
+notice-assignment,69;60,human-classified,"Line 69 is the ordinal 7º at the beginning of line 60, not a separate final line."
+recognition,69,human-corrected,"The baseline read the confirmed ordinal 7º as 70."
+recognition,10-25,human-reviewed,"User supplied corrections or OK confirmations in review.html. Interlinear word and spurious diacritic remain separately annotated rather than flattened into running text."
+notice-boundaries,1-69,user-confirmed,"User confirms all seven pilot notice boundaries; there are no continuations from or to adjacent images."

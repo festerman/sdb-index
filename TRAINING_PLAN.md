@@ -98,6 +98,25 @@ each proposed field, even if those are not exported to the original columns.
 Deliverable: a coordinate-aware baseline and manually checked notice-to-index
 mapping for a pilot subset. Do not train until that mapping is reliable.
 
+### Reviewed pilot status
+
+Image `C0020717_00011` has seven confirmed notice mappings (1751/004-010).
+The user confirmed boundaries and reading order and reported no continuations
+onto adjacent images. Inserted/interlinear text and a spurious diacritic
+detection are separately annotated; the baseline XML and recognized lines
+remain unchanged.
+
+Human readings are saved in `baseline/C0020717_00011/reviewed-lines.json`,
+with review status and measurements in `review-status.json`. On 65 ordinary
+reviewed lines, the original model has 79 character edits over 2,939 reference
+characters (2.69% CER; NFC, case/punctuation/line-end markers retained).
+This excludes the three attached regions and the spurious region; it is not
+a field-accuracy measurement or a corpus-wide estimate. The reviewed HTML
+must be preserved, not regenerated over the user's corrections.
+
+The pilot is ready for Phase 2's field-level provenance checks. Training has
+not started, and dataset expansion/held-out evaluation remain outstanding.
+
 ## Phase 2: separate usable supervision from enrichment
 
 1. Read only `Mall 1700-talet` as the main source. Exclude helper sheets,

@@ -1,0 +1,8 @@
+image_id,dbref,index_sort_key,index_name,line_orders,reading_position,review_status,continues_from,continues_to,notes
+C0020717_00011,EI:1/1751/004,4,Peter Persson,34-40,left first,confirmed,none,none,"Line 34 is the deceased's inserted first name."
+C0020717_00011,EI:1/1751/005,5,Lars Persson,41-47,left second,confirmed,none,none,
+C0020717_00011,EI:1/1751/006,6,Erik Jansson,48-59,left third,confirmed,none,none,
+C0020717_00011,EI:1/1751/007,7,Margareta Bergia,60-69,left fourth,confirmed,none,none,"Line 69 is 7º at the beginning of line 60. It is not a final body line."
+C0020717_00011,EI:1/1751/008,8,Margta Jansdotter,1-9,right first,confirmed,none,none,
+C0020717_00011,EI:1/1751/009,9,Anna Olsdotter,10-20;22-25,right second,confirmed,none,none,"Line 20 is war above bestod on line 22; line 21 is the vocal mark over u in uti on line 22 and not a text line."
+C0020717_00011,EI:1/1751/010,10,Anna Jansdotter,26-33,right third,confirmed,none,none,

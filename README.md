@@ -43,6 +43,60 @@ CUDA support, but no CUDA device was available in this environment:
 compatible GPU and driver are available. The `-r` flag exposes the underlying
 exception instead of only reporting that processing failed.
 
+## Phase 1 baseline review
+
+Generate the pilot's unchanged-model recognition and line coordinates:
+
+```sh
+source .venv/bin/activate
+python baseline.py
+```
+
+The default image is `C0020717_00011.jpg`. To process another downloaded image:
+
+```sh
+python baseline.py C0020717_00012.jpg
+```
+
+Each run creates `baseline/<image-id>/` containing PAGE XML, recognized lines
+in JSON, a local `review.html`, a run log and a manifest with source checksums,
+versions and the inference command. Existing output directories are not
+overwritten. Original images, weights and the spreadsheet are left unchanged.
+
+Open `baseline/C0020717_00011/review.html` in a browser to compare numbered
+line polygons with machine text. For the pilot, manually confirm:
+
+- reading order and any missed or incorrectly split lines;
+- each notice's `DBref` and first/last line numbers;
+- continuations from/to adjacent images;
+- which spreadsheet rows belong to each notice, including implied deaths.
+
+The initial pilot has proposed links in
+`baseline/C0020717_00011/notice-review.csv` and observations in `issues.csv`.
+Links are unverified until reviewed. Confirmed special-region associations are
+recorded separately in `annotations.json` and displayed in the review page;
+they do not imply that all notice boundaries have been checked. The original
+machine text and coordinates remain unchanged.
+
+The image 11 pilot is now reviewed: all seven notice boundaries and reading
+order are confirmed, with no continuations to/from adjacent images.
+`reviewed-lines.json` preserves the human readings separately from the original
+baseline, and `review-status.json` records the review and measurements.
+The reviewed HTML contains manual edits; do not regenerate it over those edits.
+Where its displayed machine column was edited, baseline comparisons still use
+the original `lines.json`.
+
+The pilot's character error rate is 79 edits / 2,939 reference characters
+(2.69%) across 65 ordinary reviewed lines, using NFC normalization and retaining
+case, punctuation and line-end markers. Attached/interlinear text and the
+spurious diacritic region are excluded from this measurement. It is not
+field-level indexing accuracy or a corpus-wide estimate.
+
+No complete transcription is needed at this stage. Recognition is uncorrected
+baseline output, not training ground truth. Notice-to-index links remain
+unverified until reviewed; baseline generation alone does not finish Phase 1.
+See [the training plan](TRAINING_PLAN.md) for the remaining phases.
+
 ## IIIF downloader environment
 
 The official Riksarkivet IIIF downloader is installed in `iiif_download/`.

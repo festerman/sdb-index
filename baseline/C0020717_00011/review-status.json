@@ -1,0 +1,34 @@
+{
+  "image_id": "C0020717_00011",
+  "status": "pilot-reviewed",
+  "notice_count": 7,
+  "notice_boundaries": "user-confirmed",
+  "reading_order": "user-confirmed; serialized baseline order retained",
+  "continuations_from_adjacent_images": false,
+  "continuations_to_adjacent_images": false,
+  "reviewed_region_count": 69,
+  "standalone_reviewed_line_count": 65,
+  "attached_regions": [
+    20,
+    34,
+    69
+  ],
+  "spurious_line_regions": [
+    21
+  ],
+  "cer": {
+    "scope": "65 standalone reviewed lines only; detached/interlinear regions excluded",
+    "normalization": "NFC; retain case, punctuation and line-end markers",
+    "character_edits": 79,
+    "reference_characters": 2939,
+    "value": 0.026879891119428376
+  },
+  "reviewed_machine_column_changes": [
+    11
+  ],
+  "limitations": [
+    "Pilot reviewed only: no corpus-wide accuracy claim or training performed.",
+    "Interlinear/inserted text is not automatically merged into parent-line transcription.",
+    "No numerical field accuracy claimed without evidence-linked field evaluation."
+  ]
+}
